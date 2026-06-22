@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Employee Salary Prediction</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="card">
+
+
+<h1>Employee Salary Prediction</h1>
+
+
+
+<h2>Upload Employee CSV</h2>
+
+
+<input type="file" id="csvFile" accept=".csv">
+
+
+<button onclick="uploadCSV()">
+Upload CSV
+</button>
+
+
+<p id="fileName"></p>
+
+
+
+<div class="stats">
+
+<p>
+Total Employees:
+<span id="employeeCount">0</span>
+</p>
+
+
+<p>
+Total Columns:
+<span id="columnCount">0</span>
+</p>
+
+
+</div>
+
+
+
+<table id="dataTable"></table>
+
+
+
+<hr>
+
+
+
+<h2>Enter Employee Details</h2>
+
+
+<input id="age" placeholder="Age">
+
+
+<input id="experience" placeholder="Experience">
+
+
+
+<select id="education">
+
+<option>Select Education</option>
+<option>B.Tech</option>
+<option>MCA</option>
+<option>MBA</option>
+
+</select>
+
+
+
+<select id="department">
+
+<option>Select Department</option>
+<option>IT</option>
+<option>Finance</option>
+<option>HR</option>
+</select>
+
+<select id="role">
+<option>Select job Role</option>
+<option>Developer</option>
+<option>Analyst</option>
+<option>Manager</option>
+</select>
+
+<select id="location">
+<option>Select  Location</option>
+<option>Lucknow</option>
+<option>Delhi</option>
+<option>Noida</option>
+<option>Mumbai</option>
+</select>
+
+
+
+<button onclick="predictSalary()">
+Predict Salary
+</button>
+
+
+
+<h2 id="salaryResult"></h2>
+
+
+
+</div>
+
+
+</div>
+
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+
+</body>
+
+
+</html>

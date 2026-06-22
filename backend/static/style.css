@@ -1,0 +1,244 @@
+*{
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+
+body{
+
+    margin:0;
+    min-height:100vh;
+    background:linear-gradient(135deg,#df1c77,#67a9eb);
+    color:#1e293b;
+
+}
+
+
+.container{
+
+    width:100%;
+    padding:40px 20px;
+    display:flex;
+    justify-content:center;
+
+}
+
+
+
+.card{
+
+    width:600px;
+    background:rgb(155, 110, 233);
+    padding:35px;
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.12);
+
+}
+
+
+
+h1{
+
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
+    color:#1d4ed8;
+
+}
+
+
+h2{
+
+    font-size:20px;
+    margin-top:25px;
+    color:#bd0f2c;
+
+}
+
+
+
+input,
+select{
+
+    width:100%;
+    padding:14px;
+
+    margin:8px 0;
+
+    border:1px solid #0bc67e;
+
+    border-radius:10px;
+
+    font-size:15px;
+
+    background:#fff;
+
+}
+
+
+
+input:focus,
+select:focus{
+
+    outline:none;
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,0.15);
+
+}
+
+
+
+button{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+
+
+#fileName{
+
+    margin-top:10px;
+
+    color:#475569;
+
+    font-size:14px;
+
+}
+
+
+
+.stats{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    margin:20px 0;
+
+}
+
+
+
+.stats p{
+
+    flex:1;
+
+    background:#dd7608;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    font-weight:600;
+
+}
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+td{
+
+    border:1px solid #e2e8f0;
+
+    padding:10px;
+
+    font-size:13px;
+
+}
+
+
+
+tr:first-child{
+
+    background:#2563eb;
+
+    color:rgb(238, 2, 2);
+
+    font-weight:bold;
+
+}
+
+
+
+hr{
+
+    margin:30px 0;
+
+    border:none;
+
+    border-top:1px solid #e2e8f0;
+
+}
+
+
+
+#salaryResult{
+
+    margin-top:25px;
+
+    padding:18px;
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
